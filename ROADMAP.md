@@ -1,75 +1,163 @@
 # Roadmap
 
-Topics by technology and level. Suggested order: Tailwind and React first, Next.js after that, and design in parallel.
+[Português](ROADMAP.pt-BR.md)
+
+The topics I want to study, by area and level. I do the Tailwind and React topics first, then Next.js, and design goes in parallel. The notes do not exist until I study each topic, so there are no links here. When I finish one, I tick it and add the note to the table in the README.
+
+The questions under each topic are what I want to be able to answer in my own words.
 
 ## Tailwind CSS
 
 ### Level 1: basics
 
-- [ ] [Utility classes](notes/tailwind/01-utility-classes.md)
-- [ ] [Layout with flex and grid](notes/tailwind/02-layout-with-flex-and-grid.md)
-- [ ] [Responsive prefixes and states](notes/tailwind/03-responsive-and-states.md)
-- [ ] [Config and design tokens](notes/tailwind/04-config-and-design-tokens.md)
+- [ ] Utility classes
+  - What does a utility class replace compared with writing CSS by hand?
+  - How do the spacing and size scales work, for example p-4, w-1/2 and text-lg?
+  - Where do I look up a class I do not recognize?
+- [ ] Layout with flex and grid
+  - When is flex the better choice and when is grid?
+  - What do the justify and items classes control?
+  - How do gap, margin and padding differ?
+- [ ] Responsive prefixes and states
+  - Why does Tailwind style mobile first?
+  - Which breakpoints does a project use and where are they defined?
+  - How do I combine a responsive prefix with a state, for example md:hover:?
+- [ ] Config and design tokens
+  - What does the config file hold?
+  - How do I add a brand color and use it in a class?
+  - Why do design tokens keep a site consistent?
 
 ### Level 2: intermediate
 
-- [ ] [Reusing styles in components](notes/tailwind/05-reusing-styles-in-components.md)
-- [ ] [Dark mode and theming](notes/tailwind/06-dark-mode-and-theming.md)
+- [ ] Reusing styles in components
+  - When is a repeated class list worth extracting?
+  - How do component props change the classes that are applied?
+  - How do I keep long class lists readable?
+- [ ] Dark mode and theming
+  - How is dark mode switched on, by system setting or by a toggle?
+  - How do color variables help with several themes?
+  - How do I test both modes quickly?
 
 ### Level 3: advanced
 
-- [ ] [Animations and transitions](notes/tailwind/07-animations-and-transitions.md)
-- [ ] [Plugins and custom utilities](notes/tailwind/08-plugins-and-custom-utilities.md)
+- [ ] Animations and transitions
+  - What do the transition, duration and ease classes control?
+  - How do I define a custom animation in the config?
+  - Which animations are heavy on phones?
+- [ ] Plugins and custom utilities
+  - Which official plugins exist and what do they add?
+  - When is a custom utility better than a component?
+  - How do I keep one set of tokens across several client sites?
 
 ## React
 
 ### Level 1: basics
 
-- [ ] [Components, props and state](notes/react/01-components-props-and-state.md)
-- [ ] [Events, lists and conditional rendering](notes/react/02-events-lists-and-conditional-rendering.md)
-- [ ] [Effects and data fetching](notes/react/03-effects-and-data-fetching.md)
-- [ ] [Routing and forms](notes/react/04-routing-and-forms.md)
+- [ ] Components, props and state
+  - What is the difference between props and state?
+  - What makes a component render again?
+  - How do I find which component draws a given part of the screen?
+- [ ] Events, lists and conditional rendering
+  - How does an event handler update state?
+  - Why do list items need a key?
+  - How are loading, empty and error screens usually written?
+- [ ] Effects and data fetching
+  - What is an effect and when does it run?
+  - How do loading, success and error states fit together?
+  - Where do environment variables and API URLs live?
+- [ ] Routing and forms
+  - How does the app decide which page to show?
+  - How is a controlled form input connected to state?
+  - Where is form validation done, and where should it also be done on the back end?
 
 ### Level 2: intermediate
 
-- [ ] [Reviewing AI-generated React](notes/react/05-reviewing-ai-generated-react.md)
-- [ ] [Context and shared state](notes/react/06-context-and-shared-state.md)
-- [ ] [Custom hooks](notes/react/07-custom-hooks.md)
+- [ ] Reviewing AI-generated React
+  - Is the component doing too many things?
+  - Is state kept in the right place?
+  - Are errors, loading states and the login token handled safely?
+- [ ] Context and shared state
+  - When is context enough and when do I need a state library?
+  - What causes extra renders when context changes?
+  - How does the login state reach every page?
+- [ ] Custom hooks
+  - Why do projects extract logic into hooks?
+  - What are the rules of hooks?
+  - How do I trace what a hook returns?
 
 ### Level 3: advanced
 
-- [ ] [Performance and re-renders](notes/react/08-performance-and-rerenders.md)
-- [ ] [Testing the frontend](notes/react/09-testing-the-frontend.md)
+- [ ] Performance and re-renders
+  - How do I see which components re-render?
+  - When do memoization and lazy loading help?
+  - Which mistakes make lists slow?
+- [ ] Testing the frontend
+  - What is the difference between a component test and an end-to-end test?
+  - Which flows of a client site deserve a test first?
+  - How can an agent run these tests on every change?
 
 ## Next.js
 
 ### Level 1: basics
 
-- [ ] [Rendering modes](notes/nextjs/01-rendering-modes.md)
-- [ ] [Routing and layouts](notes/nextjs/02-routing-and-layouts.md)
+- [ ] Rendering modes
+  - What does the browser receive in each mode?
+  - Why does a plain client-rendered React app struggle with search engines?
+  - Which mode fits a landing page and which fits a dashboard?
+- [ ] Routing and layouts
+  - How do folders map to URLs?
+  - What is a layout and what does it share between pages?
+  - How are dynamic routes written?
 
 ### Level 2: intermediate
 
-- [ ] [Metadata and SEO](notes/nextjs/03-metadata-and-seo.md)
-- [ ] [Images, fonts and performance](notes/nextjs/04-images-fonts-and-performance.md)
-- [ ] [Calling my back end](notes/nextjs/05-calling-my-backend.md)
+- [ ] Metadata and SEO
+  - Where is metadata defined for a page?
+  - How do I generate a sitemap and a robots file?
+  - How do I check the result in the browser and in Search Console?
+- [ ] Images, fonts and performance
+  - What does the image component do for me?
+  - How are fonts loaded to avoid layout shifts?
+  - How do I measure the result?
+- [ ] Calling my back end
+  - How do I configure the API URL for each environment?
+  - What is CORS and why does it block requests?
+  - Where should the login token be stored?
 
 ### Level 3: advanced
 
-- [ ] [Caching and revalidation](notes/nextjs/06-caching-and-revalidation.md)
+- [ ] Caching and revalidation
+  - Which data is cached by default?
+  - How do I refresh a page after the owner edits content?
+  - How do I debug a page that shows old data?
 
 ## Design
 
 ### Level 1: basics
 
-- [ ] [Hierarchy, spacing and typography](notes/design/01-hierarchy-spacing-and-typography.md)
-- [ ] [Color and brand](notes/design/02-color-and-brand.md)
+- [ ] Hierarchy, spacing and typography
+  - What draws the eye first on this page and is that the right thing?
+  - How much space between elements looks consistent?
+  - Which font sizes and weights make a clear scale?
+- [ ] Color and brand
+  - How many colors does a site really need?
+  - How do I pick text and background pairs with enough contrast?
+  - How do I record the palette so an AI tool follows it?
 
 ### Level 2: intermediate
 
-- [ ] [Layout patterns for local business sites](notes/design/03-layout-patterns-for-local-business-sites.md)
-- [ ] [Accessibility basics](notes/design/04-accessibility-basics.md)
+- [ ] Layout patterns for local business sites
+  - What should a visitor see first on a barbershop page?
+  - Where do services, prices, gallery, map and booking go?
+  - What makes a phone layout easy to use with one hand?
+- [ ] Accessibility basics
+  - Which contrast ratio do I aim for?
+  - How do I test keyboard navigation?
+  - What must every form field have?
 
 ### Level 3: advanced
 
-- [ ] [Motion design principles](notes/design/05-motion-design-principles.md)
+- [ ] Motion design principles
+  - Which actions deserve an animation?
+  - How long should a transition last?
+  - How do I respect the reduced motion setting?
