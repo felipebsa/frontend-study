@@ -1,57 +1,46 @@
-# Frontend studies / Estudos de frontend
+# Frontend Studies
 
-[English](#english) | [Português](#português)
+[Português](README.pt-BR.md)
 
-## English
+I use AI a lot to build frontend, and I don't plan to write all the React and Tailwind code by hand. But I want to understand it well enough to read what it generates, review it, fix it when it breaks, and know why a layout works.
 
-I plan to use AI as my main tool for frontend design and implementation, so I want to understand the code it produces. This repository is where I keep my notes on Tailwind CSS, React and Next.js, from the basics to the intermediate and advanced levels.
+So I'm studying Tailwind CSS, React, Next.js and design, from the basics up, focusing on what I need to do that.
 
-I do not need to write every component by hand. I need to read the code, recognize what each part does, ask for the right changes and find the problem when something breaks.
+This repository is where I keep my notes from that.
 
-### Structure
+## How it's organized
 
-```text
-frontend-study/
-├── notes/        one note per topic, in my own words
-│   ├── tailwind/
-│   ├── react/
-│   ├── nextjs/
-│   └── design/
-├── examples/     small experiments, one folder each
-├── ROADMAP.md    topics by level, with checkboxes
-└── JOURNAL.md    one entry for each day I study
-```
+Notes are split by area inside `notes/`: `tailwind`, `react`, `nextjs` and `design`. Each topic has its own numbered folder inside its area, in the order I studied it, so the numbers only exist for topics I actually studied. Every folder has the same note in two languages: `.en.md` for English and `.pt-BR.md` for Portuguese.
 
-### How I use it
+The `examples/` folder is for code examples of what I'm studying.
 
-1. Pick the next topic in ROADMAP.md.
-2. Read the documentation, then write the note in my own words.
-3. Read or build one small example and put it in examples/.
-4. Add an entry to JOURNAL.md and commit.
+The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists by area and level.
 
-## Português
+## Notes
 
-Pretendo usar IA como minha ferramenta principal pra design e implementação de frontend, então quero entender o código que ela gera. Este repositório guarda minhas anotações de Tailwind CSS, React e Next.js, do básico ao intermediário e avançado.
+### Tailwind CSS
 
-Não preciso escrever cada componente na mão. Preciso ler o código, reconhecer o que cada parte faz, pedir as mudanças certas e achar o problema quando algo quebra.
+| # | Topic | English | Português |
+|---|---|---|---|
 
-### Estrutura
+### React
 
-```text
-frontend-study/
-├── notes/        uma anotação por tópico, com minhas palavras
-│   ├── tailwind/
-│   ├── react/
-│   ├── nextjs/
-│   └── design/
-├── examples/     experimentos pequenos, uma pasta pra cada
-├── ROADMAP.md    tópicos por nível, com checkboxes
-└── JOURNAL.md    uma entrada pra cada dia de estudo
-```
+| # | Topic | English | Português |
+|---|---|---|---|
 
-### Como eu uso
+### Next.js
 
-1. Escolho o próximo tópico no ROADMAP.md.
-2. Leio a documentação e escrevo a anotação com minhas palavras.
-3. Leio ou monto um exemplo pequeno e coloco em examples/.
-4. Adiciono uma entrada no JOURNAL.md e faço o commit.
+| # | Topic | English | Português |
+|---|---|---|---|
+
+### Design
+
+| # | Topic | English | Português |
+|---|---|---|---|
+
+## How I study
+
+I watch or read something about the topic, write the notes in my own words, and then review them to fix what I got wrong. When I can, I connect the topic to my own projects, like [LocTis](https://github.com/felipebsa/LocTis) and [Nippon-System](https://github.com/felipebsa/Nippon-System).
+
+## References
+
