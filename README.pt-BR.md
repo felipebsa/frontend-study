@@ -10,7 +10,7 @@ Esse repositório é onde eu guardo as minhas anotações desse estudo.
 
 ## Como tá organizado
 
-As anotações ficam separadas por área dentro de `notes/`: `tailwind`, `react`, `nextjs` e `design`. Cada tema tem sua própria pasta numerada dentro da área, na ordem em que eu estudei, então os números só existem pros temas que eu realmente estudei. Toda pasta tem a mesma anotação em dois idiomas: `.en.md` pra inglês e `.pt-BR.md` pra português.
+As anotações ficam separadas por área dentro de `notes/`: `tailwind`, `react`, `nextjs` e `design`. Cada sessão de estudo tem sua própria pasta numerada dentro da área, na ordem em que eu estudei. Uma sessão pode cobrir vários temas, e a anotação separa eles com títulos. Toda pasta tem a mesma anotação em dois idiomas: `.en.md` pra inglês e `.pt-BR.md` pra português. As pastas vazias com `.gitkeep` só guardam o nome do próximo tema.
 
 A pasta `examples/` tem a mesma divisão por área e guarda os exemplos de código e exercícios do que eu tô estudando. Os exercícios ficam em inglês.
 

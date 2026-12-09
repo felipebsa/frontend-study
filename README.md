@@ -10,7 +10,7 @@ This repository is where I keep my notes from that.
 
 ## How it's organized
 
-Notes are split by area inside `notes/`: `tailwind`, `react`, `nextjs` and `design`. Each topic has its own numbered folder inside its area, in the order I studied it, so the numbers only exist for topics I actually studied. Every folder has the same note in two languages: `.en.md` for English and `.pt-BR.md` for Portuguese.
+Notes are split by area inside `notes/`: `tailwind`, `react`, `nextjs` and `design`. Each study session has its own numbered folder inside its area, in the order I studied it. A session can cover several topics, and the note separates them with headings. Every folder has the same note in two languages: `.en.md` for English and `.pt-BR.md` for Portuguese. Empty folders with a `.gitkeep` only hold the name of the next topic.
 
 The `examples/` folder has the same split by area and holds the code examples and exercises for what I'm studying. The exercises are in English.
 
