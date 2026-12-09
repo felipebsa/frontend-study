@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theme and arbitrary values</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<style type="text/tailwindcss">
+  @theme {
+    --color-olive: #5a6b3a;
+    --color-cream: #f5f1e3;
+  }
+</style>
+<body>
+  <section class="flex min-h-screen flex-col items-center justify-center gap-6 bg-olive px-6 text-center">
+    <h1 class="text-5xl font-bold text-cream md:text-7xl">Landing page hero</h1>
+    <p class="max-w-[40ch] text-lg text-cream">One short supporting sentence.</p>
+    <a href="#" class="rounded-lg bg-cream px-6 py-3 font-semibold text-olive hover:bg-[#e6dfc4]">Talk on WhatsApp</a>
+  </section>
+</body>
+</html>
