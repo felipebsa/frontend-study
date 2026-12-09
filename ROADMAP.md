@@ -10,30 +10,30 @@ The questions under each topic are what I want to be able to answer in my own wo
 
 ### Level 1: basics
 
-- [ ] Utility classes
+- [x] Utility classes
   - What does a utility class replace compared with writing CSS by hand?
   - How do the spacing and size scales work, for example p-4, w-1/2 and text-lg?
   - Where do I look up a class I do not recognize?
-- [ ] Layout with flex and grid
+- [x] Layout with flex and grid
   - When is flex the better choice and when is grid?
   - What do the justify and items classes control?
   - How do gap, margin and padding differ?
-- [ ] Responsive prefixes and states
+- [x] Responsive prefixes and states
   - Why does Tailwind style mobile first?
   - Which breakpoints does a project use and where are they defined?
   - How do I combine a responsive prefix with a state, for example md:hover:?
-- [ ] Config and design tokens
+- [x] Config and design tokens
   - What does the config file hold?
   - How do I add a brand color and use it in a class?
   - Why do design tokens keep a site consistent?
 
 ### Level 2: intermediate
 
-- [ ] Reusing styles in components
+- [x] Reusing styles in components
   - When is a repeated class list worth extracting?
   - How do component props change the classes that are applied?
   - How do I keep long class lists readable?
-- [ ] Dark mode and theming
+- [x] Dark mode and theming
   - How is dark mode switched on, by system setting or by a toggle?
   - How do color variables help with several themes?
   - How do I test both modes quickly?

@@ -10,30 +10,30 @@ As perguntas embaixo de cada tema são o que eu quero conseguir responder com as
 
 ### Nível 1: básico
 
-- [ ] Classes utilitárias
+- [x] Classes utilitárias
   - O que uma classe utilitária substitui comparado com escrever CSS na mão?
   - Como funcionam as escalas de espaçamento e tamanho, tipo p-4, w-1/2 e text-lg?
   - Onde eu procuro uma classe que não conheço?
-- [ ] Layout com flex e grid
+- [x] Layout com flex e grid
   - Quando o flex é melhor e quando o grid é melhor?
   - O que as classes justify e items controlam?
   - Qual a diferença entre gap, margin e padding?
-- [ ] Prefixos responsivos e estados
+- [x] Prefixos responsivos e estados
   - Por que o Tailwind estiliza mobile first?
   - Quais breakpoints um projeto usa e onde eles são definidos?
   - Como eu combino um prefixo responsivo com um estado, tipo md:hover:?
-- [ ] Config e design tokens
+- [x] Config e design tokens
   - O que o arquivo de config guarda?
   - Como eu adiciono a cor de uma marca e uso ela numa classe?
   - Por que os design tokens deixam o site consistente?
 
 ### Nível 2: intermediário
 
-- [ ] Reaproveitando estilos em componentes
+- [x] Reaproveitando estilos em componentes
   - Quando vale a pena extrair uma lista de classes que se repete?
   - Como as props de um componente mudam as classes aplicadas?
   - Como eu mantenho listas de classes longas legíveis?
-- [ ] Dark mode e temas
+- [x] Dark mode e temas
   - Como o dark mode é ativado, pela configuração do sistema ou por um botão?
   - Como as variáveis de cor ajudam com vários temas?
   - Como eu testo os dois modos rápido?

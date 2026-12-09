@@ -12,7 +12,7 @@ This repository is where I keep my notes from that.
 
 Notes are split by area inside `notes/`: `tailwind`, `react`, `nextjs` and `design`. Each topic has its own numbered folder inside its area, in the order I studied it, so the numbers only exist for topics I actually studied. Every folder has the same note in two languages: `.en.md` for English and `.pt-BR.md` for Portuguese.
 
-The `examples/` folder is for code examples of what I'm studying.
+The `examples/` folder has the same split by area and holds the code examples and exercises for what I'm studying. The exercises are in English.
 
 The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists by area and level.
 
@@ -22,6 +22,7 @@ The topics I still want to study are in [ROADMAP.md](ROADMAP.md), as checklists 
 
 | # | Topic | English | Português |
 |---|---|---|---|
+| 00 | Tailwind basics | [en](notes/tailwind/00-tailwind-basics/tailwind-basics.en.md) | [pt-BR](notes/tailwind/00-tailwind-basics/tailwind-basics.pt-BR.md) |
 
 ### React
 
