@@ -12,7 +12,7 @@ Esse repositório é onde eu guardo as minhas anotações desse estudo.
 
 As anotações ficam separadas por área dentro de `notes/`: `tailwind`, `react`, `nextjs` e `design`. Cada tema tem sua própria pasta numerada dentro da área, na ordem em que eu estudei, então os números só existem pros temas que eu realmente estudei. Toda pasta tem a mesma anotação em dois idiomas: `.en.md` pra inglês e `.pt-BR.md` pra português.
 
-A pasta `examples/` é pros exemplos de código do que eu tô estudando.
+A pasta `examples/` tem a mesma divisão por área e guarda os exemplos de código e exercícios do que eu tô estudando. Os exercícios ficam em inglês.
 
 Os temas que eu ainda quero estudar tão no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md), em listas por área e nível.
 
@@ -22,6 +22,7 @@ Os temas que eu ainda quero estudar tão no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md)
 
 | # | Tema | English | Português |
 |---|---|---|---|
+| 00 | Tailwind básico | [en](notes/tailwind/00-tailwind-basics/tailwind-basics.en.md) | [pt-BR](notes/tailwind/00-tailwind-basics/tailwind-basics.pt-BR.md) |
 
 ### React
 
