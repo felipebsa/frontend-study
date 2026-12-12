@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md)
 
-Os temas que eu quero estudar, por área e nível. Eu faço os de Tailwind e React primeiro, depois Next.js, e o design vai em paralelo. As anotações só existem depois que eu estudo cada tema, então não tem link aqui. Quando eu termino um, marco aqui e coloco a anotação na tabela do README.
+Os temas que eu quero estudar, por área e nível. Eu faço os de Tailwind e React primeiro, depois Next.js, e o design vai em paralelo. 3D e animação fica por último, depois de React e Next.js. As anotações só existem depois que eu estudo cada tema, então não tem link aqui. Quando eu termino um, marco aqui e coloco a anotação na tabela do README.
 
 As perguntas embaixo de cada tema são o que eu quero conseguir responder com as minhas palavras.
 
@@ -44,6 +44,7 @@ As perguntas embaixo de cada tema são o que eu quero conseguir responder com as
   - O que as classes transition, duration e ease controlam?
   - Como eu defino uma animação própria na config?
   - Quais animações pesam no celular?
+  - Relacionado: animação guiada por scroll com GSAP tá em [3D e animação](#3d-e-animação).
 - [ ] Plugins e utilitárias customizadas
   - Quais plugins oficiais existem e o que eles adicionam?
   - Quando uma utilitária customizada é melhor que um componente?
@@ -76,6 +77,9 @@ As perguntas embaixo de cada tema são o que eu quero conseguir responder com as
   - O componente tá fazendo coisa demais?
   - O estado tá no lugar certo?
   - Erros, estados de carregamento e o token de login são tratados com segurança?
+  - O que entra no meu checklist de revisão de frontend?
+  - Funciona no celular e numa conexão lenta?
+  - Como eu confirmo que o site continua funcionando depois de uma edição?
 - [ ] Context e estado compartilhado
   - Quando o context basta e quando eu preciso de uma biblioteca de estado?
   - O que causa renders extras quando o context muda?
@@ -154,6 +158,14 @@ As perguntas embaixo de cada tema são o que eu quero conseguir responder com as
   - Qual taxa de contraste eu busco?
   - Como eu testo a navegação pelo teclado?
   - O que todo campo de formulário precisa ter?
+- [ ] Briefing de design pra trabalhar com IA
+  - Quais detalhes deixam o briefing específico, tipo paleta, tipografia, referências e tom?
+  - Como eu descrevo o negócio e os clientes dele?
+  - Como eu registro as decisões entre uma sessão e outra?
+- [ ] Evitando a cara genérica de IA
+  - Quais layouts e frases entregam que o site foi gerado?
+  - Como fotos reais, textos reais e uma paleta restrita mudam o resultado?
+  - Como eu passo referências?
 
 ### Nível 3: avançado
 
@@ -161,3 +173,21 @@ As perguntas embaixo de cada tema são o que eu quero conseguir responder com as
   - Quais ações merecem uma animação?
   - Quanto tempo uma transição deve durar?
   - Como eu respeito a configuração de movimento reduzido?
+  - Relacionado: como fazer animação com scroll sem travar tá em [3D e animação](#3d-e-animação).
+
+## 3D e animação
+
+### Nível 3: avançado
+
+- [ ] 3D na web
+  - O que fazem a cena, a câmera, a malha e a luz?
+  - O que o React Three Fiber acrescenta ao Three.js?
+  - Como eu carrego um modelo 3D sem deixar a página pesada?
+- [ ] Animação guiada por scroll com GSAP
+  - Quando o CSS já basta?
+  - Como funciona a animação guiada por scroll?
+  - Como eu evito animações que travam?
+- [ ] Orçamento de performance pra 3D
+  - Como eu carrego o 3D só quando precisa?
+  - Quais tamanhos são aceitáveis na página de um cliente?
+  - Qual é o fallback quando o aparelho não consegue renderizar a cena?

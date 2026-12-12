@@ -2,7 +2,7 @@
 
 [Português](ROADMAP.pt-BR.md)
 
-The topics I want to study, by area and level. I do the Tailwind and React topics first, then Next.js, and design goes in parallel. The notes do not exist until I study each topic, so there are no links here. When I finish one, I tick it and add the note to the table in the README.
+The topics I want to study, by area and level. I do the Tailwind and React topics first, then Next.js, and design goes in parallel. 3D and animation comes last, after React and Next.js. The notes do not exist until I study each topic, so there are no links here. When I finish one, I tick it and add the note to the table in the README.
 
 The questions under each topic are what I want to be able to answer in my own words.
 
@@ -44,6 +44,7 @@ The questions under each topic are what I want to be able to answer in my own wo
   - What do the transition, duration and ease classes control?
   - How do I define a custom animation in the config?
   - Which animations are heavy on phones?
+  - Related: scroll-driven animation with GSAP is under [3D and animation](#3d-and-animation).
 - [ ] Plugins and custom utilities
   - Which official plugins exist and what do they add?
   - When is a custom utility better than a component?
@@ -76,6 +77,9 @@ The questions under each topic are what I want to be able to answer in my own wo
   - Is the component doing too many things?
   - Is state kept in the right place?
   - Are errors, loading states and the login token handled safely?
+  - What is on my checklist for reviewing frontend code?
+  - Does it work on a phone and on a slow connection?
+  - How do I confirm the site still works after an edit?
 - [ ] Context and shared state
   - When is context enough and when do I need a state library?
   - What causes extra renders when context changes?
@@ -154,6 +158,14 @@ The questions under each topic are what I want to be able to answer in my own wo
   - Which contrast ratio do I aim for?
   - How do I test keyboard navigation?
   - What must every form field have?
+- [ ] Design briefing for AI-assisted work
+  - Which details make a briefing specific, such as palette, typography, references and tone?
+  - How do I describe the business and its customers?
+  - How do I record decisions between sessions?
+- [ ] Avoiding the generic AI look
+  - Which layouts and phrases give away a generated site?
+  - How do real photos, real text and a restricted palette change the result?
+  - How do I give references?
 
 ### Level 3: advanced
 
@@ -161,3 +173,21 @@ The questions under each topic are what I want to be able to answer in my own wo
   - Which actions deserve an animation?
   - How long should a transition last?
   - How do I respect the reduced motion setting?
+  - Related: building scroll animation and keeping it smooth is under [3D and animation](#3d-and-animation).
+
+## 3D and animation
+
+### Level 3: advanced
+
+- [ ] 3D on the web
+  - What do the scene, camera, mesh and light do?
+  - What does React Three Fiber add to Three.js?
+  - How do I load a 3D model and keep the page light?
+- [ ] Scroll-driven animation with GSAP
+  - When is CSS enough?
+  - How does scroll-driven animation work?
+  - How do I avoid animations that stutter?
+- [ ] Performance budget for 3D
+  - How do I load the 3D only when it is needed?
+  - What sizes are acceptable on a client's page?
+  - What is the fallback when the device cannot render the scene?
