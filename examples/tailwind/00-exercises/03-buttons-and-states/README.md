@@ -1,5 +1,7 @@
 # 03 - Buttons and states
 
+[Português](README.pt-BR.md)
+
 Practice state variants, which is where Tailwind is the most useful.
 
 ## Goal

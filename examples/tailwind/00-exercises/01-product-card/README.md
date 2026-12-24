@@ -1,5 +1,7 @@
 # 01 - Product card
 
+[Português](README.pt-BR.md)
+
 Practice spacing, color, borders, shadows and typography.
 
 ## Goal

@@ -1,5 +1,7 @@
 # Tailwind exercises
 
+[Português](README.pt-BR.md)
+
 Each folder has an `index.html` with my solution and a `README.md` with the task.
 
 ## How to use

@@ -1,5 +1,7 @@
 # 02 - Responsive navbar
 
+[Português](README.pt-BR.md)
+
 Practice flex, gap, alignment and thinking mobile first.
 
 ## Goal
